@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Figma Capture",
+  "version": "1.0",
+  "description": "Inject Figma HTML-to-Design capture script into any page",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_title": "Inject Figma Capture"
+  },
+  "icons": {
+    "48": "icon.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
